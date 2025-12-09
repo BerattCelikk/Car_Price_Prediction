@@ -64,4 +64,4 @@ if st.button("Fiyatı Tahmin Et 🚀"):
 
 # --- ALT BİLGİ ---
 st.markdown("---")
-st.caption("Geliştirici: [Senin Adın] | Veri Kaynağı: Kaggle UK Used Car Dataset")
+st.caption("Geliştirici: Berat Erol Çelik | Veri Kaynağı: Kaggle UK Used Car Dataset")
