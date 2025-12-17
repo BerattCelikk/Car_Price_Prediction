@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 # --- BAŞLIK VE GİRİŞ ---
-st.title("🚗 Araç Fiyat Tahmin Sistemi")
+st.title("Araç Fiyat Tahmin Sistemi")
 st.markdown("Bu proje, makine öğrenmesi kullanarak **İkinci El Araç Fiyatlarını** tahmin eder.")
 st.write("Lütfen aracın özelliklerini soldaki menüden seçiniz.")
 
@@ -35,7 +35,7 @@ tax = st.sidebar.number_input("Vergi (Tax £)", min_value=0, value=145)
 mpg = st.sidebar.number_input("Yakıt Tüketimi (MPG)", min_value=0.0, value=55.4)
 
 # --- TAHMİN BUTONU ---
-if st.button("Fiyatı Tahmin Et 🚀"):
+if st.button("Fiyatı Tahmin Et"):
     # Girdileri sözlük (dict) haline getir (inference.py böyle istiyor)
     input_data = {
         'year': year,
